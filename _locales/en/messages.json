@@ -1697,6 +1697,27 @@
   "bookmarks_open_in_new_tab_group": {
     "message": "Open in new tab group"
   },
+  "newtab_open_in_tab_group": {
+    "message": "Open in tab group"
+  },
+  "newtab_tab_group_untitled": {
+    "message": "Unnamed group"
+  },
+  "newtab_tab_group_create": {
+    "message": "New group and open"
+  },
+  "newtab_tab_group_unsupported": {
+    "message": "Tab groups are unavailable in this browser."
+  },
+  "newtab_tab_group_unavailable": {
+    "message": "This group is no longer available. Please try again."
+  },
+  "newtab_tab_group_open_failed": {
+    "message": "Could not open the tab."
+  },
+  "newtab_tab_group_add_failed": {
+    "message": "The tab opened, but could not be added to the group."
+  },
   "newtab_open_in_new_tab": {
     "message": "Open in new tab"
   },

@@ -1,6 +1,7 @@
 // Where the page goes: the default search engine, opening addresses and
 // cards in this or another tab, and the feedback control's links.
 import * as NEWTAB_FEEDBACK_CONTROL_RUNTIME from '../../feedback-control';
+import { createTabGroupPicker } from '../../tab-group-picker';
 import * as NEWTAB_PAGE_NAVIGATION from '../../page-navigation';
 import { DefaultSearchEngine } from '../../../shared/search-panel/default-engine';
 import type { PageContext } from '../../app/context';
@@ -17,6 +18,8 @@ function createNavigationPart(ctx: PageContext, deps: NavigationPartDeps) {
   // The default search engine, which the page's search and navigation follow.
   const searchEngine = new DefaultSearchEngine(settings);
   searchEngine.follow();
+
+  const { openInTabGroup } = createTabGroupPicker({ t, showToast });
 
   const {
     navigateToUrl,
@@ -65,6 +68,7 @@ function createNavigationPart(ctx: PageContext, deps: NavigationPartDeps) {
     navigateToUrl,
     openCommunityQrDialog,
     openExternalNewTabUrl,
+    openInTabGroup,
     openFeedbackExternalUrl,
     openUrlFromNewtabCard,
     searchEngine,

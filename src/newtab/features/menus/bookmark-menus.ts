@@ -54,7 +54,7 @@ function createBookmarkMenusPart(ctx: PageContext, deps: BookmarkMenusPartDeps) 
     deleteBookmarkFromContextTarget,
     hasShortcutForBookmarkFolder
   } = deps.transfers;
-  const { openExternalNewTabUrl } = deps.navigation;
+  const { openExternalNewTabUrl, openInTabGroup } = deps.navigation;
 
   const {
     openBookmarkFolderTabGroupConfirmation,
@@ -119,6 +119,7 @@ function createBookmarkMenusPart(ctx: PageContext, deps: BookmarkMenusPartDeps) 
     t,
     openFolderColorPicker,
     openExternalNewTabUrl,
+    openInTabGroup,
     openBookmarkEditor,
     openBookmarkFolderTabGroupConfirmation,
     deleteBookmarkFromContextTarget,

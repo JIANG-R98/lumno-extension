@@ -68,6 +68,7 @@ describe('a folder shortcut under its context menu', () => {
 
     await openMenu(newtab, 'Docs');
     expect(state('Docs')).toEqual([true, true]);
+    expect(document.querySelector(`${CONTEXT_MENU} [data-value="open-in-existing-tab-group"]`)).toBeNull();
     expect(state('Tools')).toEqual([false, false]);
     await openMenu(newtab, 'Tools');
     expect(state('Docs')).toEqual([false, false]);
@@ -76,6 +77,7 @@ describe('a folder shortcut under its context menu', () => {
     expect(state('Tools')).toEqual([false, false]);
     // A website shortcut has no folder icon to open.
     expect(state('Site')).toEqual([true, false]);
+    expect(document.querySelector(`${CONTEXT_MENU} [data-value="open-in-existing-tab-group"]`)).not.toBeNull();
   });
 
   it.each([

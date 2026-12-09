@@ -2,6 +2,7 @@
 // actions the bookmark bar's menu runs.
 // Context menu items, by the value the menu reports when one is chosen.
 const NEWTAB_CONTEXT_MENU_OPEN_VALUE = 'open-in-new-tab';
+const OPEN_IN_EXISTING_TAB_GROUP_VALUE = 'open-in-existing-tab-group';
 const BOOKMARK_CONTEXT_MENU_OPEN_GROUP_VALUE = 'open-in-new-tab-group';
 const BOOKMARK_CONTEXT_MENU_EDIT_VALUE = 'edit';
 const FOLDER_COLOR_CONTEXT_MENU_VALUE = 'folder-color';
@@ -27,6 +28,7 @@ const BOOKMARK_TOPBAR_SURFACE_MODE_ACTION = 'set-bookmark-topbar-surface-mode';
 
 export {
   NEWTAB_CONTEXT_MENU_OPEN_VALUE,
+  OPEN_IN_EXISTING_TAB_GROUP_VALUE,
   BOOKMARK_CONTEXT_MENU_OPEN_GROUP_VALUE,
   BOOKMARK_CONTEXT_MENU_EDIT_VALUE,
   FOLDER_COLOR_CONTEXT_MENU_VALUE,

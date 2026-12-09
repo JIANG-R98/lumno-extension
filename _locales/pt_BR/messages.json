@@ -1697,6 +1697,27 @@
   "bookmarks_open_in_new_tab_group": {
     "message": "Abrir em novo grupo de guias"
   },
+  "newtab_open_in_tab_group": {
+    "message": "Abrir em grupo de abas"
+  },
+  "newtab_tab_group_untitled": {
+    "message": "Grupo sem nome"
+  },
+  "newtab_tab_group_create": {
+    "message": "Criar grupo e abrir"
+  },
+  "newtab_tab_group_unsupported": {
+    "message": "Grupos de abas não estão disponíveis neste navegador."
+  },
+  "newtab_tab_group_unavailable": {
+    "message": "Este grupo não está mais disponível. Tente novamente."
+  },
+  "newtab_tab_group_open_failed": {
+    "message": "Não foi possível abrir a aba."
+  },
+  "newtab_tab_group_add_failed": {
+    "message": "A aba foi aberta, mas não pôde ser adicionada ao grupo."
+  },
   "newtab_open_in_new_tab": {
     "message": "Abrir em nova guia"
   },

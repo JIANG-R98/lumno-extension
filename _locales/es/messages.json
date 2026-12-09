@@ -1697,6 +1697,27 @@
   "bookmarks_open_in_new_tab_group": {
     "message": "Abrir en un grupo de pestañas nuevo"
   },
+  "newtab_open_in_tab_group": {
+    "message": "Abrir en un grupo de pestañas"
+  },
+  "newtab_tab_group_untitled": {
+    "message": "Grupo sin nombre"
+  },
+  "newtab_tab_group_create": {
+    "message": "Crear grupo y abrir"
+  },
+  "newtab_tab_group_unsupported": {
+    "message": "Los grupos de pestañas no están disponibles en este navegador."
+  },
+  "newtab_tab_group_unavailable": {
+    "message": "Este grupo ya no está disponible. Inténtalo de nuevo."
+  },
+  "newtab_tab_group_open_failed": {
+    "message": "No se pudo abrir la pestaña."
+  },
+  "newtab_tab_group_add_failed": {
+    "message": "La pestaña se abrió, pero no se pudo añadir al grupo."
+  },
   "newtab_open_in_new_tab": {
     "message": "Abrir en una pestaña nueva"
   },

@@ -1697,6 +1697,27 @@
   "bookmarks_open_in_new_tab_group": {
     "message": "Ouvrir dans un nouveau groupe d’onglets"
   },
+  "newtab_open_in_tab_group": {
+    "message": "Ouvrir dans un groupe d’onglets"
+  },
+  "newtab_tab_group_untitled": {
+    "message": "Groupe sans nom"
+  },
+  "newtab_tab_group_create": {
+    "message": "Créer un groupe et ouvrir"
+  },
+  "newtab_tab_group_unsupported": {
+    "message": "Les groupes d’onglets ne sont pas disponibles dans ce navigateur."
+  },
+  "newtab_tab_group_unavailable": {
+    "message": "Ce groupe n’est plus disponible. Réessayez."
+  },
+  "newtab_tab_group_open_failed": {
+    "message": "Impossible d’ouvrir l’onglet."
+  },
+  "newtab_tab_group_add_failed": {
+    "message": "L’onglet est ouvert, mais n’a pas pu être ajouté au groupe."
+  },
   "newtab_open_in_new_tab": {
     "message": "Ouvrir dans un nouvel onglet"
   },

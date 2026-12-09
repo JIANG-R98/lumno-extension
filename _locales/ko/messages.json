@@ -1697,6 +1697,27 @@
   "bookmarks_open_in_new_tab_group": {
     "message": "새 탭 그룹에서 열기"
   },
+  "newtab_open_in_tab_group": {
+    "message": "탭 그룹에서 열기"
+  },
+  "newtab_tab_group_untitled": {
+    "message": "이름 없는 그룹"
+  },
+  "newtab_tab_group_create": {
+    "message": "새 그룹을 만들고 열기"
+  },
+  "newtab_tab_group_unsupported": {
+    "message": "이 브라우저에서는 탭 그룹을 사용할 수 없습니다."
+  },
+  "newtab_tab_group_unavailable": {
+    "message": "그룹을 사용할 수 없습니다. 다시 시도하세요."
+  },
+  "newtab_tab_group_open_failed": {
+    "message": "탭을 열 수 없습니다."
+  },
+  "newtab_tab_group_add_failed": {
+    "message": "탭은 열렸지만 그룹에 추가할 수 없습니다."
+  },
   "newtab_open_in_new_tab": {
     "message": "새 탭에서 열기"
   },

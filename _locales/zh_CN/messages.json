@@ -1697,6 +1697,27 @@
   "bookmarks_open_in_new_tab_group": {
     "message": "在新标签页组中打开"
   },
+  "newtab_open_in_tab_group": {
+    "message": "在标签组中打开"
+  },
+  "newtab_tab_group_untitled": {
+    "message": "未命名分组"
+  },
+  "newtab_tab_group_create": {
+    "message": "新建分组并打开"
+  },
+  "newtab_tab_group_unsupported": {
+    "message": "当前浏览器不支持标签组。"
+  },
+  "newtab_tab_group_unavailable": {
+    "message": "分组已不可用，请重试。"
+  },
+  "newtab_tab_group_open_failed": {
+    "message": "无法打开标签页。"
+  },
+  "newtab_tab_group_add_failed": {
+    "message": "标签页已打开，但无法加入分组。"
+  },
   "newtab_open_in_new_tab": {
     "message": "在新标签页打开"
   },

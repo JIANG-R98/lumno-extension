@@ -16,7 +16,7 @@ import type { ShortcutDock } from '../dom/shortcut-dock';
 import type { ShortcutContextTarget } from './shortcut-types';
 import { isShortcutFolder } from '../../domain/shortcuts/normalize';
 import type { ShortcutItem } from '../../domain/shortcuts/types';
-import { BOOKMARK_CONTEXT_MENU_OPEN_GROUP_VALUE, FOLDER_COLOR_CONTEXT_MENU_VALUE, NEWTAB_CONTEXT_MENU_OPEN_VALUE, SHORTCUT_CONTEXT_MENU_EDIT_VALUE, SHORTCUT_CONTEXT_MENU_HIDE_ADD_VALUE, SHORTCUT_CONTEXT_MENU_REMOVE_VALUE, SHORTCUT_GROUP_MENU_VALUES } from '../menu-values';
+import { OPEN_IN_EXISTING_TAB_GROUP_VALUE, BOOKMARK_CONTEXT_MENU_OPEN_GROUP_VALUE, FOLDER_COLOR_CONTEXT_MENU_VALUE, NEWTAB_CONTEXT_MENU_OPEN_VALUE, SHORTCUT_CONTEXT_MENU_EDIT_VALUE, SHORTCUT_CONTEXT_MENU_HIDE_ADD_VALUE, SHORTCUT_CONTEXT_MENU_REMOVE_VALUE, SHORTCUT_GROUP_MENU_VALUES } from '../menu-values';
 import type { SurfaceLocale } from '../../shared/i18n/surface-locale';
 
 
@@ -34,6 +34,7 @@ interface ShortcutContextMenuDeps {
   // Opens a folder shortcut's menu, or its site.
   openShortcutUrl(shortcut: ShortcutItem): unknown;
   openExternalNewTabUrl(url: string, disposition: Disposition): unknown;
+  openInTabGroup(url: string, source: HTMLElement): void;
   removeShortcutById(shortcutId: string): unknown;
   openBookmarkFolderTabGroupConfirmation(target: BookmarkEditTarget): void;
   t: Translate;
@@ -69,6 +70,7 @@ function createShortcutContextMenu(deps: ShortcutContextMenuDeps) {
     openShortcutEditor,
     openShortcutUrl,
     openExternalNewTabUrl,
+    openInTabGroup,
     removeShortcutById,
     openBookmarkFolderTabGroupConfirmation,
     t,
@@ -236,6 +238,10 @@ function createShortcutContextMenu(deps: ShortcutContextMenuDeps) {
         title: shortcut.title,
         element: sourceElement
       });
+      return;
+    }
+    if (action === OPEN_IN_EXISTING_TAB_GROUP_VALUE && !isShortcutFolder(shortcut)) {
+      openInTabGroup(shortcut.url, sourceElement);
       return;
     }
     if (action === SHORTCUT_CONTEXT_MENU_EDIT_VALUE) {

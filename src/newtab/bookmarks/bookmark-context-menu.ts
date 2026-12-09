@@ -9,7 +9,7 @@ import type { SelectMenuInstance } from '../react/select-menu';
 import type { ShortcutSite } from '../shortcuts/shortcut-types';
 import type { BookmarksRuntime } from './bookmarks-runtime';
 import * as NEWTAB_BOOKMARKS_STORE from './bookmarks-store';
-import { BOOKMARK_CONTEXT_MENU_EDIT_VALUE, BOOKMARK_CONTEXT_MENU_OPEN_GROUP_VALUE, FOLDER_COLOR_CONTEXT_MENU_VALUE, NEWTAB_CONTEXT_MENU_OPEN_VALUE } from '../menu-values';
+import { OPEN_IN_EXISTING_TAB_GROUP_VALUE, BOOKMARK_CONTEXT_MENU_EDIT_VALUE, BOOKMARK_CONTEXT_MENU_OPEN_GROUP_VALUE, FOLDER_COLOR_CONTEXT_MENU_VALUE, NEWTAB_CONTEXT_MENU_OPEN_VALUE } from '../menu-values';
 import type { SurfaceLocale } from '../../shared/i18n/surface-locale';
 import type { BookmarkSectionParts } from './bookmark-section-parts';
 import type { DragSessions } from '../drag-sessions';
@@ -43,6 +43,7 @@ interface BookmarkContextMenuDeps {
   t: Translate;
   openFolderColorPicker(folderId: string, title: string, sourceElement?: HTMLElement | null): Promise<void>;
   openExternalNewTabUrl(url: string, disposition: Disposition): unknown;
+  openInTabGroup(url: string, source: HTMLElement): void;
   openBookmarkEditor(target: BookmarkContextTarget): void;
   openBookmarkFolderTabGroupConfirmation(target: BookmarkContextTarget): void;
   deleteBookmarkFromContextTarget(target: BookmarkContextTarget): boolean;
@@ -68,6 +69,7 @@ function createBookmarkContextMenu(deps: BookmarkContextMenuDeps) {
     t,
     openFolderColorPicker,
     openExternalNewTabUrl,
+    openInTabGroup,
     openBookmarkEditor,
     openBookmarkFolderTabGroupConfirmation,
     deleteBookmarkFromContextTarget,
@@ -134,6 +136,11 @@ function createBookmarkContextMenu(deps: BookmarkContextMenuDeps) {
         action: NEWTAB_CONTEXT_MENU_OPEN_VALUE,
         value: NEWTAB_CONTEXT_MENU_OPEN_VALUE,
         label: t('newtab_open_in_new_tab', 'Open in new tab')
+      });
+      options.push({
+        action: OPEN_IN_EXISTING_TAB_GROUP_VALUE,
+        value: OPEN_IN_EXISTING_TAB_GROUP_VALUE,
+        label: t('newtab_open_in_tab_group', 'Open in tab group')
       });
       // Copies the site into the shortcuts and leaves the bookmark where
       // it is; dragging the bookmark onto the shortcuts moves it instead.
@@ -252,6 +259,10 @@ function createBookmarkContextMenu(deps: BookmarkContextMenuDeps) {
     }
     if (action === NEWTAB_CONTEXT_MENU_OPEN_VALUE) {
       openExternalNewTabUrl(target.url, 'newTab');
+      return;
+    }
+    if (action === OPEN_IN_EXISTING_TAB_GROUP_VALUE && !target.isFolder) {
+      openInTabGroup(target.url, target.element);
       return;
     }
     if (action === BOOKMARK_CONTEXT_MENU_ADD_SHORTCUT_VALUE) {

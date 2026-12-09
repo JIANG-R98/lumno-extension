@@ -1697,6 +1697,27 @@
   "bookmarks_open_in_new_tab_group": {
     "message": "新しいタブグループで開く"
   },
+  "newtab_open_in_tab_group": {
+    "message": "タブグループで開く"
+  },
+  "newtab_tab_group_untitled": {
+    "message": "名前のないグループ"
+  },
+  "newtab_tab_group_create": {
+    "message": "新しいグループで開く"
+  },
+  "newtab_tab_group_unsupported": {
+    "message": "このブラウザーではタブグループを利用できません。"
+  },
+  "newtab_tab_group_unavailable": {
+    "message": "グループを利用できません。もう一度お試しください。"
+  },
+  "newtab_tab_group_open_failed": {
+    "message": "タブを開けませんでした。"
+  },
+  "newtab_tab_group_add_failed": {
+    "message": "タブは開きましたが、グループに追加できませんでした。"
+  },
   "newtab_open_in_new_tab": {
     "message": "新しいタブで開く"
   },

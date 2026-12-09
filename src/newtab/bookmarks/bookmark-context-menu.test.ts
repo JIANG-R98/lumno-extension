@@ -20,6 +20,7 @@ function setUp() {
     t: (_key, fallback) => fallback,
     openFolderColorPicker: () => Promise.resolve(),
     openExternalNewTabUrl() {},
+    openInTabGroup() {},
     openBookmarkEditor() {},
     openBookmarkFolderTabGroupConfirmation() {},
     deleteBookmarkFromContextTarget: () => false,

@@ -46,7 +46,7 @@ function createShortcutMenusPart(ctx: PageContext, deps: ShortcutMenusPartDeps) 
     removeShortcutById,
     shortcutList
   } = deps.shortcutStore;
-  const { openExternalNewTabUrl, openUrlFromNewtabCard } = deps.navigation;
+  const { openExternalNewTabUrl, openUrlFromNewtabCard, openInTabGroup } = deps.navigation;
   const {
     openBookmarkCascadeMenu,
     openBookmarkEditor,
@@ -116,6 +116,7 @@ function createShortcutMenusPart(ctx: PageContext, deps: ShortcutMenusPartDeps) 
     openShortcutEditor,
     openShortcutUrl,
     openExternalNewTabUrl,
+    openInTabGroup,
     removeShortcutById,
     openBookmarkFolderTabGroupConfirmation,
     t,

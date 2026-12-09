@@ -177,8 +177,8 @@ describe('a bookmark card\'s context menu', () => {
       ]
     });
     const site = await contextMenu(newtab, newtab.card('7'));
-    expect(site.map(([value]) => value)).toEqual(['open-in-new-tab', 'add-shortcut', 'edit', 'remove']);
-    expect(site[1]).toEqual(['add-shortcut', false, 'Add to shortcuts']);
+    expect(site.map(([value]) => value)).toEqual(['open-in-new-tab', 'open-in-existing-tab-group', 'add-shortcut', 'edit', 'remove']);
+    expect(site[2]).toEqual(['add-shortcut', false, 'Add to shortcuts']);
     await escape(newtab);
     expect((await contextMenu(newtab, newtab.card('6'))).find(([value]) => value === 'add-shortcut')).toEqual(['add-shortcut', true, 'Already in shortcuts']);
     await escape(newtab);

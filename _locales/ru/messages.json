@@ -1697,6 +1697,27 @@
   "bookmarks_open_in_new_tab_group": {
     "message": "Открыть в новой группе вкладок"
   },
+  "newtab_open_in_tab_group": {
+    "message": "Открыть в группе вкладок"
+  },
+  "newtab_tab_group_untitled": {
+    "message": "Группа без названия"
+  },
+  "newtab_tab_group_create": {
+    "message": "Создать группу и открыть"
+  },
+  "newtab_tab_group_unsupported": {
+    "message": "Группы вкладок недоступны в этом браузере."
+  },
+  "newtab_tab_group_unavailable": {
+    "message": "Эта группа больше недоступна. Попробуйте снова."
+  },
+  "newtab_tab_group_open_failed": {
+    "message": "Не удалось открыть вкладку."
+  },
+  "newtab_tab_group_add_failed": {
+    "message": "Вкладка открыта, но добавить её в группу не удалось."
+  },
   "newtab_open_in_new_tab": {
     "message": "Открыть в новой вкладке"
   },
